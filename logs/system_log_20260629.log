@@ -1,0 +1,23 @@
+=========================================
+Welcome, AMER FETRA BIN ABDULLAH!
+=========================================
+Current Date & Time: Mon Jun 29 18:28:49 +08 2026
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.8G  954G   1% /
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       554Mi       6.9Gi       3.9Mi       189Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+--- TOP 5 PROCESSES BY CPU ---
+    PID CMD                         %CPU
+  13427 bash /home/user/linux_assig 40.0
+      1 /usr/lib/systemd/systemd --  0.1
+    177 @dbus-daemon --system --add  0.0
+    445 /init                        0.0
+   9846 /usr/lib/systemd/systemd-ud  0.0
+=========================================
+Output successfully saved to: /home/user/linux_assignment/logs/system_log_20260629.log

@@ -1,0 +1,6 @@
+******************************************
+ Student Submission Folder Generator 
+******************************************
+Date: $(date)
+
+Error: student_list.txt not found in $BASE_DIR
